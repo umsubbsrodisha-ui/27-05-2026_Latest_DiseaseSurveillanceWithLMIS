@@ -1,0 +1,4 @@
+1.dotnet ef migrations add InitialLMIS --project .\Surveillance.Infrastructure\ --startup-project .\UPHC.SurveillanceDashboard_Staging_Clean_Architecture_DeepSeek\
+
+2.dotnet ef database update --project .\Surveillance.Infrastructure\ --startup-project .\UPHC.SurveillanceDashboard_Staging_Clean_Architecture_DeepSeek\
+3..20260522090849_InitialLMIS

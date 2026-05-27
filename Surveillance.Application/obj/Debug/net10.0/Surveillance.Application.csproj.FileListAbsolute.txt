@@ -1,0 +1,15 @@
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\bin\Debug\net10.0\Surveillance.Application.deps.json
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\bin\Debug\net10.0\Surveillance.Application.dll
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\bin\Debug\net10.0\Surveillance.Application.pdb
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\bin\Debug\net10.0\Surveillance.Domain.dll
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\bin\Debug\net10.0\Surveillance.Domain.pdb
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\obj\Debug\net10.0\Surveillance.Application.csproj.AssemblyReference.cache
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\obj\Debug\net10.0\Surveillance.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\obj\Debug\net10.0\Surveillance.Application.AssemblyInfoInputs.cache
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\obj\Debug\net10.0\Surveillance.Application.AssemblyInfo.cs
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\obj\Debug\net10.0\Surveillance.Application.csproj.CoreCompileInputs.cache
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\obj\Debug\net10.0\Surveill.7CCD550A.Up2Date
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\obj\Debug\net10.0\Surveillance.Application.dll
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\obj\Debug\net10.0\refint\Surveillance.Application.dll
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\obj\Debug\net10.0\Surveillance.Application.pdb
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Application\obj\Debug\net10.0\ref\Surveillance.Application.dll

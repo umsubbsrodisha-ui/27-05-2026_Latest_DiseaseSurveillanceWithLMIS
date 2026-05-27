@@ -1,0 +1,12 @@
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\bin\Debug\net10.0\Surveillance.Domain.deps.json
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\bin\Debug\net10.0\Surveillance.Domain.dll
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\bin\Debug\net10.0\Surveillance.Domain.pdb
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\obj\Debug\net10.0\Surveillance.Domain.csproj.AssemblyReference.cache
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\obj\Debug\net10.0\Surveillance.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\obj\Debug\net10.0\Surveillance.Domain.AssemblyInfoInputs.cache
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\obj\Debug\net10.0\Surveillance.Domain.AssemblyInfo.cs
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\obj\Debug\net10.0\Surveillance.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\obj\Debug\net10.0\Surveillance.Domain.dll
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\obj\Debug\net10.0\refint\Surveillance.Domain.dll
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\obj\Debug\net10.0\Surveillance.Domain.pdb
+C:\Users\Prameela\Desktop\Project\27-05-2026_Latest_DiseaseSurveillanceWithLMIS\Surveillance.Domain\obj\Debug\net10.0\ref\Surveillance.Domain.dll
